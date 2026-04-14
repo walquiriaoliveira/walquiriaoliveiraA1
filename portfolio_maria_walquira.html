@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Walquira | Portfólio Profissional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f0f9ff; /* Azul celeste ultra claro */
+            --accent: #0c4a6e; /* Azul escuro profundo */
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --border: #e2e8f0;
+            --sky-blue: #0ea5e9;
+            --dark-blue-gradient: linear-gradient(135deg, #0ea5e9 0%, #0c4a6e 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Header */
+        header {
+            padding: 3rem 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-size: 1.5rem;
+            letter-spacing: -0.5px;
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            transition: color 0.2s;
+            margin: 0;
+        }
+
+        nav a:hover {
+            color: var(--sky-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0 6rem;
+            text-align: center;
+        }
+
+        .profile-wrapper {
+            margin-bottom: 2.5rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .foto-circular {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+            padding: 2px;
+            background: var(--dark-blue-gradient);
+            box-shadow: 0 10px 25px rgba(12, 74, 110, 0.15);
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.2rem;
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+            background: var(--dark-blue-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 650px;
+            font-weight: 300;
+            margin: 0 auto;
+        }
+
+        .hero strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* Projects Section */
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .section-title::after {
+            content: "";
+            height: 1px;
+            flex-grow: 1;
+            background: var(--border);
+        }
+
+        .projects-list {
+            display: grid;
+            gap: 4rem;
+            margin-bottom: 8rem;
+        }
+
+        .project-item {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            transition: transform 0.3s ease;
+            padding: 1.5rem;
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .project-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .project-item h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .project-item p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            max-width: 500px;
+        }
+
+        .project-link {
+            text-decoration: none;
+            color: var(--sky-blue);
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 6rem 0 4rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .contact-info h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .contact-links a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .contact-links a:hover {
+            color: var(--sky-blue);
+        }
+
+        .copyright {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            header { padding: 2rem 0; }
+            .hero { padding: 2rem 0 4rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">MW.</div>
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="sobre" class="hero">
+                <div class="profile-wrapper">
+                    <img src="WhatsApp Image 2026-04-13 at 11.56.34.jpeg" alt="MARIA WALQUIRA PEREIRA DE OLIVEIRA" class="foto-circular">
+                </div>
+                <h1>Olá, eu sou Maria Walquira.</h1>
+                <p>
+                    Sou uma entusiasta de tecnologia e estudante dedicada de <strong>Sistemas para Internet</strong>. 
+                    Minha paixão reside em transformar ideias complexas em interfaces elegantes e funcionais. 
+                    Com um olhar atento ao design e uma base sólida em desenvolvimento web, busco constantemente 
+                    aprimorar a experiência do usuário através de soluções criativas e código limpo. 
+                    Acredito que a tecnologia deve ser acessível, intuitiva e, acima de tudo, capaz de conectar pessoas.
+                </p>
+            </section>
+
+            <section id="projetos">
+                <div class="section-title">Projetos Selecionados</div>
+                <div id="projetos-container" class="projects-list">
+                    <!-- Projetos via JS -->
+                </div>
+            </section>
+        </main>
+
+        <footer id="contato">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <h4>Vamos conversar?</h4>
+                    <div class="contact-links">
+                        <a href="mailto:maria.walquira@exemplo.com">waalkirialopes@gmail.com</a>
+                        <a href="#" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 MARIA WALQUIRA PEREIRA DE OLIVEIRA</p>
+                    <p>Milton Brandão, Piauí</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const projetos = [
+            {
+                titulo: "Lista de Tarefas",
+                descricao: "Uma abordagem minimalista para organização diária, construída com JavaScript puro e foco em produtividade.",
+                link: "https://github.com/walquiriaoliveira?tab=repositories"
+            },
+            {
+                titulo: "Portfólio Profissional",
+                descricao: "Desenvolvimento de uma identidade visual moderna e responsiva para apresentação de competências técnicas.",
+                link: "https://github.com/walquiriaoliveira"
+            }
+        ];
+
+        function renderizarProjetos() {
+            const container = document.getElementById('projetos-container');
+            container.innerHTML = '';
+
+            projetos.forEach(projeto => {
+                const item = document.createElement('div');
+                item.className = 'project-item';
+                
+                item.innerHTML = `
+                    <h3>${projeto.titulo}</h3>
+                    <p>${projeto.descricao}</p>
+                    <a href="${projeto.link}" class="project-link" target="_blank">Ver detalhes ↗</a>
+                `;
+                
+                container.appendChild(item);
+            });
+        }
+
+        window.onload = renderizarProjetos;
+    </script>
+</body>
+</html>
